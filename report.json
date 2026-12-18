@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-18T14:58:52.934860+04:00",
+  "checked": "2026-12-18T14:59:20.815153+04:00",
   "sources": {
     "https://scholarscup.org/calendar/2027-abu-dhabi/": {
       "hash": "bd694a3068eade85f2386b3853cdf9d425edc80370b95f4c3ef963de89fad03b",
       "state": "공고 확인 필요"
     },
     "https://challengeon.atrc.ae/en/challenges/jic2026": {
-      "hash": "77f036ba87db613d6bc279b16c3b59838c94a6856d1bd067b03882d57ff1ef51",
+      "hash": "cba0e96742efb044319b85372bc4cd173d7f9c90364697a512cdf39d13a9d0c2",
       "state": "변경 감지 · 검증 필요"
     },
     "https://www.mubarmijalemarat.com/": {
@@ -29,7 +29,7 @@
       "state": "공고 확인 필요"
     },
     "https://aurak.ac.ae/iwam-rak-eisc-2027": {
-      "hash": "383245b3f98361af533eba3b2b75a81671b24bf8747529b7b2fc2ccc133630d9",
+      "hash": "b98a9ea95c50ff725b858f1e022b9dda5e5a4b7929fa8fa94f1226a574c0f288",
       "state": "변경 감지 · 검증 필요"
     },
     "https://robofestuae.com/": {
@@ -46,7 +46,7 @@
     },
     "https://edustream.ae/steam-champions-uae-2026-2027/": {
       "hash": "21b07519ac7f55839f94efff56a30ae471ef65984a76d22372144fb0a8b7316d",
-      "state": "변경 감지 · 검증 필요"
+      "state": "공고 확인 필요"
     },
     "https://www.kangaroouae.org/iksc": {
       "hash": "a68e9620b77a26bce283a850a87331c76d6de586e03365c7139031c1fec0b477",
