@@ -10,18 +10,27 @@ permissions:
   contents: write
   pages: write
   id-token: write
+concurrency:
+  group: daily-pages
+  cancel-in-progress: false
 jobs:
   monitor:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - run: python3 monitor.py
       - run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add report.json
-          git diff --cached --quiet || (git commit -m "Daily source check" && git push)
+          git diff --cached --quiet || (git commit -m "Daily source check" && git pull --rebase origin main && git push origin main)
       - run: |
           mkdir -p site
           cp index.html report.json site/
