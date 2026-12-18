@@ -1,0 +1,32 @@
+name: Daily source monitor
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/daily.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 monitor.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add report.json
+          git diff --cached --quiet || (git commit -m "Daily source check" && git push)
+      - run: |
+          mkdir -p site
+          cp index.html report.json site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
