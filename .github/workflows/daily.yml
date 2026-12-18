@@ -6,6 +6,8 @@ on:
   push:
     paths:
       - '.github/workflows/daily.yml'
+      - 'index.html'
+      - 'monitor.py'
 permissions:
   contents: write
   pages: write
