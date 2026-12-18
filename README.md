@@ -1,0 +1,1 @@
+UAE Young Achievers. UAE 07:00 daily source monitoring; not verified new announcements. Enable Settings > Pages > GitHub Actions. Public data only. Shared link is a snapshot, not live sync. No paid API. School eligibility must be verified; exclude Math Kangaroo and Arabic-only competitions.
