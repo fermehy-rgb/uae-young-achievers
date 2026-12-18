@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-18T14:59:20.815153+04:00",
+  "checked": "2026-12-18T15:03:17.828476+04:00",
   "sources": {
     "https://scholarscup.org/calendar/2027-abu-dhabi/": {
       "hash": "bd694a3068eade85f2386b3853cdf9d425edc80370b95f4c3ef963de89fad03b",
       "state": "공고 확인 필요"
     },
     "https://challengeon.atrc.ae/en/challenges/jic2026": {
-      "hash": "cba0e96742efb044319b85372bc4cd173d7f9c90364697a512cdf39d13a9d0c2",
+      "hash": "f62c381957fd9f9cf57898c02b625aab5c5fa09e019cc8275f4c4ba4e758ab75",
       "state": "변경 감지 · 검증 필요"
     },
     "https://www.mubarmijalemarat.com/": {
@@ -29,7 +29,7 @@
       "state": "공고 확인 필요"
     },
     "https://aurak.ac.ae/iwam-rak-eisc-2027": {
-      "hash": "b98a9ea95c50ff725b858f1e022b9dda5e5a4b7929fa8fa94f1226a574c0f288",
+      "hash": "df405d97abcfc2f40e144104442aa6220291edd04e25d90a5838c7f6348743af",
       "state": "변경 감지 · 검증 필요"
     },
     "https://robofestuae.com/": {
