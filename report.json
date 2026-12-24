@@ -1,20 +1,20 @@
 {
-  "checked": "2026-12-23T07:35:27.281065+04:00",
+  "checked": "2026-12-24T07:36:57.223233+04:00",
   "sources": {
     "https://scholarscup.org/calendar/2027-abu-dhabi/": {
       "hash": "8d7b61036d80b830331e536035c0b8b302431a9c1940a97de9dff29afbf0018e",
       "state": "공고 확인 필요"
     },
     "https://challengeon.atrc.ae/en/challenges/jic2026": {
-      "hash": "a6685222b14bd4ecfe7b7bbfc4e77e0944f5ff679ed384626efec20a34ea7080",
+      "hash": "218ff8c2c478ebbcd1d1b76215f0679613ec29dd976e3e39035656c884d96e79",
       "state": "변경 감지 · 검증 필요"
     },
     "https://www.mubarmijalemarat.com/": {
-      "hash": "51834c109b78cda9e1cb296377e5cd9cc8a4418e95610162fc62d369def65db0",
+      "hash": "b1d6790b0e573364942fa02475224092cd68061a2f9410235181084e0ea3f6d9",
       "state": "변경 감지 · 검증 필요"
     },
     "https://uaesg.com/chess": {
-      "hash": "5889e68974d8abd64ecebb986482ff1dfbe89807a0e4d3ee7db82f5f058908f2",
+      "hash": "26982afe31016165c82fe151181277b9da3917ba06b7913c85aa4f32b3c4b662",
       "state": "변경 감지 · 검증 필요"
     },
     "https://sportscup.adek.ae/en": {
@@ -22,30 +22,30 @@
     },
     "https://sasmo.sg/": {
       "hash": "90bf28fd0795bf89e904427657ce5cf5a9074f7ebe2a27bb014608eebf3750e4",
-      "state": "변경 감지 · 검증 필요"
-    },
-    "https://kenkenuae.com/championship": {
-      "hash": "d07d24b155e4ee3ef640c842b5aeadfc7be65a54e81258e10c15b9f401065868",
       "state": "공고 확인 필요"
     },
+    "https://kenkenuae.com/championship": {
+      "hash": "6f0ebecca2b4e75b15504acd1cf8cfd3a4734606bbd299064bd920be078a34b1",
+      "state": "변경 감지 · 검증 필요"
+    },
     "https://aurak.ac.ae/iwam-rak-eisc-2027": {
-      "hash": "bacdf793a45f3a91d6a0b488518e472d2b20611116a03e3ac80c2f80eb751256",
+      "hash": "73836dd9eef6875851d152b5db1f1d7e2620d3358c7d0f72f13bfafc774fb97d",
       "state": "변경 감지 · 검증 필요"
     },
     "https://robofestuae.com/": {
-      "hash": "860062ddd1b0944d549f0445e0392a5818a654a736fb2f47766dfb668a55b733",
-      "state": "공고 확인 필요"
+      "hash": "bb47848564dcc6bb524d45c95da859807ffab602f5f15ff63c842ac36c9bccd1",
+      "state": "변경 감지 · 검증 필요"
     },
     "https://beta.scholarscup.org/calendar/": {
-      "hash": "0f0c6dc087ade7f89755c9f181fb41514741f98f5bccaa5a844d39830a4b2f7f",
+      "hash": "394f08dd2a192c6fe91eb2f486e53771b4aba2fc037256fd18f4fa7a4fb06aeb",
       "state": "변경 감지 · 검증 필요"
     },
     "https://codebattle.tech/": {
-      "hash": "96d37b8a72b19e1cf13da36401893a2d52aa877e9dbbd415fe909992a23b94a8",
+      "hash": "63566b76cdf15c88bbfb20806a1a391624ab789e9a56785694945da71ce018ba",
       "state": "변경 감지 · 검증 필요"
     },
     "https://edustream.ae/steam-champions-uae-2026-2027/": {
-      "hash": "5c82f2b03bdebd931088764cade04d0ba78447fdd26c0752f0e156503395a988",
+      "hash": "45e214f19c622f53899593b09fd5a7f91190fa3cfc17b7de23d64be67016b238",
       "state": "변경 감지 · 검증 필요"
     },
     "https://www.kangaroouae.org/iksc": {
@@ -53,8 +53,8 @@
       "state": "공고 확인 필요"
     },
     "https://www.kangaroouae.org/iklc": {
-      "hash": "f7fb182ae41f2d005c69e1fad29b91e62d4002453d3abcc15c14f825f9bb0fa6",
-      "state": "공고 확인 필요"
+      "hash": "5d87633d80e3f815ec94007eebd811e9216cd820ca806202e4e456778f2c0045",
+      "state": "변경 감지 · 검증 필요"
     }
   }
 }
